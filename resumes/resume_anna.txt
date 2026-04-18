@@ -1,0 +1,16 @@
+Anna Smith
+Email: anna.smith@email.com
+Phone: 9123456780
+
+Skills:
+Java, Spring Boot, Microservices, Docker
+
+Experience:
+5 years as Backend Developer at XYZ Ltd
+
+Education:
+M.Tech in Software Engineering
+
+Projects:
+- E-commerce Backend System
+- Payment Gateway Integration

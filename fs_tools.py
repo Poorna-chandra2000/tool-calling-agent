@@ -5,6 +5,7 @@ from PyPDF2 import PdfReader
 import docx
 
 
+# FILE SYSTEM TOOLS
 def read_file(filepath: str):
     try:
         if not os.path.exists(filepath):
@@ -43,6 +44,7 @@ def read_file(filepath: str):
         return {"success": False, "error": str(e), "trace": traceback.format_exc()}
 
 
+# List files in a directory with optional extension filter
 def list_files(directory: str, extension: str = None):
     try:
         if not os.path.exists(directory):
@@ -68,7 +70,7 @@ def list_files(directory: str, extension: str = None):
     except Exception as e:
         return [{"error": str(e)}]
 
-
+# Write content to a file, creating directories if needed
 def write_file(filepath: str, content: str):
     try:
         os.makedirs(os.path.dirname(filepath), exist_ok=True)
@@ -81,7 +83,7 @@ def write_file(filepath: str, content: str):
     except Exception as e:
         return {"success": False, "error": str(e)}
 
-
+# Search for a keyword in a file and return matching lines
 def search_in_file(filepath: str, keyword: str):
     data = read_file(filepath)
 

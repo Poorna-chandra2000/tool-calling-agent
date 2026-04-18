@@ -1,0 +1,16 @@
+Raj Kumar
+Email: raj.k@email.com
+Phone: 9012345678
+
+Skills:
+Python, FastAPI, Django, REST APIs
+
+Experience:
+3 years as Backend Developer
+
+Education:
+B.Tech in Information Technology
+
+Projects:
+- REST API for Inventory System
+- Blog Platform Backend

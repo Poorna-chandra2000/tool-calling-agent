@@ -1,0 +1,16 @@
+Mike Johnson
+Email: mike.j@email.com
+Phone: 9988776655
+
+Skills:
+Python, Deep Learning, OpenCV, YOLO
+
+Experience:
+2 years as AI Engineer
+
+Education:
+B.Sc in Data Science
+
+Projects:
+- Face Detection System
+- Object Detection with YOLO
