@@ -1,0 +1,16 @@
+Sara Williams
+Email: sara.w@email.com
+Phone: 9090909090
+
+Skills:
+SQL, Excel, Power BI, Data Visualization
+
+Experience:
+4 years as Business Analyst
+
+Education:
+MBA in Business Analytics
+
+Projects:
+- Sales Dashboard
+- Customer Insights Analysis
